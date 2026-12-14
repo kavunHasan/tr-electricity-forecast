@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Ortam
+.venv/
+.env
+
+# Veri ve modeller (büyük dosyalar repoya girmez)
+data/raw/*
+data/processed/*
+models/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+
+# Editör / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
